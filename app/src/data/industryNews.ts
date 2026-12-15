@@ -14,6 +14,51 @@ export interface NewsItem {
 // 定时任务会自动往这个数组顶部追加新条目
 export const industryNews: NewsItem[] = [
   {
+    date: '2026-12-14',
+    tag: 'GEO信源',
+    title: 'YouTube成Google AI答案第一大被引域名：37.2%的AI Overviews引用答案含YouTube，ChatGPT仅0.13%排第361位；69.3%被引长视频播放量不足1万',
+    summary: 'Profound 11月24日研究（2026年8—10月美国英语提示词，覆盖六个AI平台、370万+被引域名）显示：YouTube出现在37.19%的Google AI Overviews引用答案中、27.42%的AI Mode引用答案中，均为第一域名；在Perplexity为3.51%、Gemini 1.60%、Claude 0.78%、ChatGPT仅0.13%（第361位）。另一组11月11—18日数据显示，被Google三套AI体验引用的长视频中69.3%累计播放不足1万次。研究未披露样本总量，也不证明改标题就能提升引用。',
+    source: 'Profound研究（2026/11/24发布）；Wisevoter 2026/12/14报道',
+    content: `核心信息：
+1. 口径先说清：六个AI平台、美国英语提示词、2026年8—10月，统计超过370万个被引域名。YouTube在AI Overviews中出现在37.19%“至少引用一个来源”的答案里，AI Mode为27.42%，两个入口都排第一；占全部引用份额分别为8.75%和7.68%。
+2. 平台差距悬殊：同一份视频资产，Perplexity引用答案里出现率3.51%、Gemini 1.60%、Claude 0.78%、ChatGPT只有0.13%（在ChatGPT里排第361位）。最高与最低差约280倍——只测一个引擎等于没测。
+3. 低播放量也能被引用：Google三套AI体验（AI Overviews、AI Mode、Gemini）引用的长视频中69.3%累计播放不足1万（其中37.6%不足1000），而ChatGPT引用的视频只有27.4%不足1万。被引用靠的是内容与问题对得上、字幕和描述可解析，不是频道权重。
+4. 研究边界：未披露提示词、回答与视频的样本量；研究者明确表示，数据不能证明低播放视频更易被引用，也不能证明改标题能提升引用。
+5. 对GEO交付的启示：视频正在成为AI答案的独立信源层。客户官网之外要补三件事：口播稿/字幕文本化并放在可抓取页面，标题写清“问题+对象”，描述区放可被引用的结构化信息（时间轴、数据、来源）。监测报告里把YouTube被引单列，不要只统计官网页面。
+6. 不要跨平台套结论：Google系重度引用YouTube，ChatGPT几乎不引（0.13%）。拿Google的经验去承诺ChatGPT的可见度，是最容易被打脸的写法。
+`,
+  },
+  {
+    date: '2026-12-14',
+    tag: 'GEO商业',
+    title: 'WPP Media预测生成式搜索广告2026年98亿美元、2027年229亿美元、2030年超1200亿；ChatGPT广告上线不到200天年化10亿美元、超10万广告主；Google确认精准/词组匹配广告进入AI Overviews',
+    summary: 'WPP Media 12月7日《This Year Next Year》年终预测：全球生成式搜索广告收入2026年98亿美元、2027年229亿美元（翻倍以上）、2030年超过1200亿美元，口径只含AI搜索体验内与独立聊天机器人里的付费位，零售商站内AI导购计入电商收入。OpenAI称ChatGPT广告上线不到200天年化收入达10亿美元、超过10万广告主投放；Google 12月初确认精准匹配与词组匹配搜索广告已在AI Overviews和AI Mode展示；GA4 12月10日上线Search Generative AI独立报表，Search Console API 12月9日新增generativeAi scope；广告平台KNOREX 12月11日称5家客户进入MCP协议自动投流实测，拟直连ChatGPT与Claude。',
+    source: 'Forbes 2026/12/14（转引WPP Media 2026/12/07预测）；Google Search Central与Google Analytics 2026/12发布说明；Morketing日报2026/12/14',
+    content: `核心信息：
+1. 钱在往哪走：WPP Media 12月7日把“生成式搜索广告”单列一条：2026年98亿美元、2027年229亿美元、2030年超1200亿美元。口径只统计AI搜索体验内与独立聊天机器人里可购买的付费位，零售商站内AI导购算电商收入——引用别家数字前先对齐口径。
+2. 买方已经在跑：OpenAI称ChatGPT广告上线不到200天年化收入达10亿美元，超过10万广告主投放；Google 12月初确认精准匹配、词组匹配搜索广告已在AI Overviews与AI Mode内展示，广告主无法单独定向或排除AI位。
+3. 归因工具补齐：GA4 12月10日上线Search Generative AI报表（关联Search Console后可单看AI Overviews与AI Mode带来的自然流量与点击），Search Console API 12月9日新增generativeAi scope，12月1日GSC已补齐点击与CTR。GEO“无法量化”的技术借口正在消失。
+4. 智能体开始直接投流：KNOREX 12月11日宣布5家客户进入MCP Server自动投流实测，12月底结束测试后开放，计划兼容ChatGPT与Claude直接调起广告投放。投放入口从“人操作后台”变成“Agent调接口”。
+5. 三条预算线要分开算：自然侧“被引用”（GEO/内容）、付费侧“被投放”（AI广告位）、接口侧“被Agent调用”（MCP）。把三者混成一个“AI曝光”指标，客户没法做预算决策。
+6. 交付建议：客户月报里用GA4的Search Generative AI报表拉“AI自然引荐基线”，再单列AI广告位与MCP侧动作；不要用自然侧AI点击率去推算付费侧CPC或ROAS——Google明确说两者口径不同。
+`,
+  },
+  {
+    date: '2026-12-11',
+    tag: 'GEO数据',
+    title: 'AI引荐流量三套数据三个结论：Trakkr 7218站测ChatGPT占AI引荐89%、Claude升至7.2%月增161%，StatCounter把ChatGPT算成4.92%是因10月起不再传referrer，Ahrefs另测AI助手仅占总流量0.60%',
+    summary: 'Trakkr AI Search Traffic Index（7,218个接入GA4的网站，2026年11月11日—12月10日）：ChatGPT占AI引荐页面浏览量89.0%（上月92.3%），Claude 7.2%（上月3.7%，页面浏览量月环比+161.6%），Gemini 2.1%，Copilot 1.1%，Perplexity 0.4%。Ahrefs 126,535站样本（11月）显示AI助手合计只占总流量0.60%，Google 23.87%约为其40倍，其中ChatGPT月环比+22.5%。StatCounter 11月榜显示ChatGPT仅4.92%、Gemini 60.38%、Perplexity 29.58%——StatCounter已说明ChatGPT自10月9日（桌面）与10月29日（移动）起基本不再发送referrer，该数字不是真实下跌。',
+    source: 'Trakkr AI Search Traffic Index（2026/12/10数据，CC BY 4.0）；Ahrefs AI vs Search benchmark（2026/12/07更新，126,535站）；StatCounter/Neowin说明',
+    content: `核心信息：
+1. 三个数字不矛盾，是三个口径：Trakkr（GA4面板）说AI引荐里ChatGPT占89%，这是“AI引荐内部的份额”；Ahrefs说AI助手全部加起来只占总流量0.60%，这是“占总流量份额”；StatCounter说ChatGPT 4.92%，这是“带referrer的引荐点击份额”。混着引用必出错。
+2. 一个真实的坑：ChatGPT 10月9日（桌面）、10月29日（移动）起基本不再发送referrer，StatCounter分母被抬高，才出现Gemini 60.38%、Perplexity 29.58%、ChatGPT 4.92%的榜单。拿这张表做汇报，结论会完全反掉。
+3. 结构在变：Trakkr 30天窗口里ChatGPT份额从92.3%降到89.0%，Claude从3.7%升到7.2%（页面浏览量+161.6%），Gemini 2.1%、Copilot 1.1%、Perplexity 0.4%（2025年6月还是4.3%）。Claude在写作与代码场景很少带外链，一个月翻倍值得单列盯。
+4. 量级没变：Ahrefs 126,535站样本里AI助手合计0.60%、Google 23.87%，差约40倍；AI引荐中30.7%落在电商类站点，集中度极高。所以“GEO已取代SEO”不成立，正确表述是“占总流量仍小（0.x%量级）但增速快、且集中在少数站点”。
+5. 交付动作：客户月报至少报两个数——AI引荐占总流量比例、AI引荐内部各引擎份额；注明GA4里未识别的助手会落进Referral，需自定义渠道组补齐；引用任何第三方份额榜前先问口径与referrer覆盖。
+6. 边界：面板与流量估算都是建模值，和站点真实GA4会有差异；StatCounter的AI chatbot份额衡量的是带referrer的引荐点击，不是用户数。
+`,
+  },
+  {
     date: '2026-12-13',
     tag: 'GEO行业',
     title: '《中国企业家》×实朴科技12月13日在北京办“AI时代的品牌全球化”研讨：GEO议题进入企业家年会主论坛，实朴拟发布海外产品体系与SEPilot决策中台',
